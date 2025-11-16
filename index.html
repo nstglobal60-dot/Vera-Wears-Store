@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>VeraWears — Market Mix (Amazon + Jumia)</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="./VeraWears.css">
+<script src="https://js.paystack.co/v1/inline.js"></script>
+</head>
+<body>
+
+<!-- Topbar -->
+<div class="topbar">
+  <div class="left"><span>Deliver to: <strong>Lagos</strong></span><a href="#">Sell on VeraWears</a></div>
+  <div class="right"><a href="#">Customer Care</a></div>
+</div>
+
+<!-- Header -->
+<header class="header">
+  <div class="logo">
+    <div style="width:44px;height:44px;border-radius:8px;background:#111;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800">FW</div>
+    <div><div class="brand">VeraWears</div><small>Shop Smart · Look Stylish</small></div>
+  </div>
+  <div class="search-wrap">
+    <div class="search">
+      <select id="catSelect" aria-label="category select">
+        <option value="All">All</option><option>Men</option><option>Women</option><option>Jeans</option><option>Shoes</option>
+      </select>
+      <input id="mainSearch" placeholder="Search VeraWears — shirts, jeans, sneakers..." aria-label="search input">
+      <button id="searchBtn">Search</button>
+    </div>
+  </div>
+  <div class="nav-actions">
+    <div class="action">Hello, <strong>Sign in</strong></div>
+    <div class="action">Returns<br><small> & Orders</small></div>
+    <div class="cart-btn action">🛒 Cart <span class="cart-count" id="count">0</span></div>
+  </div>
+</header>
+
+<!-- Nav Categories -->
+<nav class="nav-cats">
+  <a href="#" data-cat="All" class="active">All</a>
+  <a href="#" data-cat="Men">Men</a>
+  <a href="#" data-cat="Women">Women</a>
+  <a href="#" data-cat="Jeans">Jeans</a>
+  <a href="#" data-cat="Shoes">Shoes</a>
+  <a href="#" data-cat="Accessories">Accessories</a>
+  <a href="#" data-cat="New Arrivals">New Arrivals</a>
+  <a href="#" data-cat="Best Sellers">Best Sellers</a>
+</nav>
+
+<!-- Hero & Carousel -->
+<div class="hero wrap">
+  <div class="carousel-container" id="carouselContainer">
+    <div class="carousel-track" id="carouselTrack"></div>
+    <div class="dots" id="carouselDots"></div>
+    <div class="arrow arrow-left">&#10094;</div>
+    <div class="arrow arrow-right">&#10095;</div>
+  </div>
+  <aside class="side-card" id="dealsContainer"></aside>
+</div>
+
+<!-- Main Content -->
+<main class="wrap content">
+  <aside class="sidebar">
+    <h3>Shop by Category</h3>
+    <nav class="cat-list">
+      <a href="#" data-cat="Men">Men</a>
+      <a href="#" data-cat="Women">Women</a>
+      <a href="#" data-cat="Jeans">Jeans</a>
+      <a href="#" data-cat="Shoes">Shoes</a>
+      <a href="#" data-cat="Accessories">Accessories</a>
+      <a href="#" data-cat="New In">New In</a>
+    </nav>
+  </aside>
+
+  <section class="products-section">
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px">
+      <div class="section-title">Recommended for you</div>
+      <div style="color:#666">Showing <span id="showingCount">0</span> products</div>
+    </div>
+    <div class="products" id="productList"></div>
+  </section>
+</main>
+
+<!-- Cart Drawer -->
+<aside class="cart-drawer" id="cartDrawer" aria-hidden="true">
+  <h3>Your Shopping Cart</h3>
+  <div id="cartItems"></div>
+  <div class="cart-footer">
+    <div class="subtotal" id="subtotal" style="font-weight:800;margin-top:12px">Total: ₦0</div>
+    <button class="checkout">Proceed to Pay</button>
+    <button class="clear">Clear Cart</button>
+  </div>
+</aside>
+
+<!-- Toast -->
+<div class="toast" id="toast">Added to cart</div>
+
+<script src="script.js"></script>
+<script src="./VeraWears.js"></script>
+</body>
+</html>
